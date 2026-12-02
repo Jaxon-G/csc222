@@ -8,4 +8,8 @@ change existing code. The real problem arises because managemnt had projected
 and made promises on a timeline based on the fast, inital pace, leading to
 broken promises and lost money.
 
-
+3.) Brooks Law states that adding manpower to a late project makes it later.
+This is because the new workers reduce the productivity of the old ones as they
+take time and resources getting situated. Additionally, the new workers begin
+the emulate the actions and mistakes of the old workers and existing code,
+resumeing the trend of downward productivity that is described in the prodcutivity trap. The gap between productivity and revenue actually only increasing as the high cost of hiring new workers results in almost no increases to only term productivity.
