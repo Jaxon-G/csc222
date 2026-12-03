@@ -1,5 +1,4 @@
-1.) A company called Sword sold a debugger for the C language that saved people
-time and effort as a source-level debugger was rare. However, when the company tried to release a version of the debugger for the C++ language, it ended up not working, even in later patches, which contributed to the company going bankrupt. When Unce Bob was able to talk to a former employee of the company it was revealed that to failure of the C++ debugger was because the rushed, messy coding that was done to quickyl create the C debugger barely ran, it could never be transitioned to C++ where the mareket was heading towards. 
+1.) A company called Sword sold a debugger for the C language that saved people time and effort as a source-level debugger was rare. However, when the company tried to release a version of the debugger for the C++ language, it ended up not working, even in later patches, which contributed to the company going bankrupt.When Unce Bob was able to talk to a former employee of the company it was revealed that to failure of the C++ debugger was because the rushed, messy coding thatwas done to quickly create the C debugger barely ran, it could never be transitioned to C++ where the mareket was heading towards. 
 
 2.) The Productivity Trap as presented in the video states that a project starts
 out fast but as time progresses it begins to slow down. The video attributes
@@ -12,7 +11,7 @@ broken promises and lost money.
 This is because the new workers reduce the productivity of the old ones as they
 take time and resources getting situated. Additionally, the new workers begin
 the emulate the actions and mistakes of the old workers and existing code,
-resumeing the trend of downward productivity that is described in the prodcutivity trap. The gap between productivity and revenue actually only increasing as the high cost of hiring new workers results in almost no increases to only term productivity.
+resumeing the trend of downward productivity that is described in the prodcutivity trap. The gap between productivity and revenue only increasing as the high cost of hiring new workers results in almost no increases to only term productivity.
 
 4.) The Big Redesign in The Sky is when the programmers eventually convince
 management to redesign the project after the original, messy code becomes too
