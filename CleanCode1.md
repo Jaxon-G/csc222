@@ -23,3 +23,28 @@ but that code is constantly being modified by the old workers to keep existing
 processes running. This gap means the new system will probably not be totally
 functional, meaning the whole redesign was a waste - the only real way to deal
 with the code rot is the find to root of it and clean it out.
+
+5.) Rigitity is the tendency of a system to resist change, it usually requires
+changes to code in many different places to fix a single bug or add a single new
+behavior. A fragile system is a system that malfunctions in many unpredictable
+ways when a single simple change is made. A malfunction occurs in one or many
+parts of a system that have not connection with the part that was changed. An
+inseperable system is a system in which those parts that might be profitablly
+used in another system cannot be seperated out of the first system. This is when
+the various parts of a system cannot be independently reused in some other
+system. Opacity is the tendency of a system to be so ineptly structured that no
+amount of effort can be applied to divine the author's orginial intent. Occurs
+when reading to code lets you know little or nothing about what the code does.
+In the end, time pressures from customers and managment led to these issues
+emerging in code, leading to messy code the eventually rots and becomes
+incredibly diffucult to work with.
+
+6.) When programmers rush and go fast, it actually slows them down. When people
+write messy code to go fast, it actually ends up impeding their progess, if you
+want to go fast you have to stay clean, the only way to go fast is to go well.
+This is hard for us to accept because for most of us it feels like we can get
+don faster by rushing but the truth is you can't, if you rush through code you
+will always slow down.
+
+7.) According to these experts, the gerneral concencus is that clean is code is
+elegent, simple, direct, written carefully, and predictable. 
