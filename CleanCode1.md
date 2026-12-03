@@ -47,4 +47,5 @@ don faster by rushing but the truth is you can't, if you rush through code you
 will always slow down.
 
 7.) According to these experts, the gerneral concencus is that clean is code is
-elegent, simple, direct, written carefully, and predictable. 
+elegent, simple, direct, written carefully, and predictable. Curly's Law states
+that a piece of code, function, class, or variable should do one thing and do it well. This ties into the previous question when dealing with programmers taking their time to create clean code that isnt opac. Programmers should write code that doesnt just get a job done in the short-term but does a job well for the entirety of the project.
