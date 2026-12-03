@@ -13,3 +13,13 @@ This is because the new workers reduce the productivity of the old ones as they
 take time and resources getting situated. Additionally, the new workers begin
 the emulate the actions and mistakes of the old workers and existing code,
 resumeing the trend of downward productivity that is described in the prodcutivity trap. The gap between productivity and revenue actually only increasing as the high cost of hiring new workers results in almost no increases to only term productivity.
+
+4.) The Big Redesign in The Sky is when the programmers eventually convince
+management to redesign the project after the original, messy code becomes too
+difficult to work with. However, the majority of people have to maintain the old
+system with a small group of programmers working together the new system. This
+causes problems as the new team has the understand and work using the old code
+but that code is constantly being modified by the old workers to keep existing
+processes running. This gap means the new system will probably not be totally
+functional, meaning the whole redesign was a waste - the only real way to deal
+with the code rot is the find to root of it and clean it out.
