@@ -48,4 +48,9 @@ will always slow down.
 
 7.) According to these experts, the gerneral concencus is that clean is code is
 elegent, simple, direct, written carefully, and predictable. Curly's Law states
-that a piece of code, function, class, or variable should do one thing and do it well. This ties into the previous question when dealing with programmers taking their time to create clean code that isnt opac. Programmers should write code that doesnt just get a job done in the short-term but does a job well for the entirety of the project.
+that a piece of code, function, class, or variable should do one thing and do itwell. This ties into the previous question when dealing with programmers taking their time to create clean code that isnt opac. Programmers should write code that doesnt just get a job done in the short-term but does a job well for the entirety of the project.
+
+8.) The Boy Scout Rule is leave the world better than you found it. Uncle Bob
+ends with it to question what if people applied the same principle to coding.
+He says that if people worked a little harder and left a module a little bit
+better than how they found it, code would improve little by little. 
