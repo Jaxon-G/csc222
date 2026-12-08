@@ -42,3 +42,13 @@ requiring even more modifications. As more devices and featues are added, the
 origincal programs becomes more and more complicated. Uncle Bob explains that
 this is how code rot develops as each small change creates new dependencies and
 makes the system harder to maintain. 
+
+6.) According to Uncle Bob, the essential characteristic of object-oriented
+design is dependency inversion, which means reversing important dependcies so
+that high-level stuff doesnt depend directly on low-level details. In the
+video, demonstrates this by changing the original copy program to use
+getchar() and putchar() instrad of depending directly on the keyboard and
+printer. These functions work through file abstraction, allowing different
+devices to be used without chaing the main copy program. This prevents code rot
+because adding new devices no longer requires adding more dependencies or
+ontional statements to the main program.
