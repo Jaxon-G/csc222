@@ -31,3 +31,14 @@ complexity. Each additional feature makes the system more complicated and makes
 it harder to maintian. Uncle Bob emphasizes the importance of having a good set
 of tests so developers can modify their code later without worrying about
 breaking existing features.
+
+5.) In the story Uncle Bob tells, a programmer is asked to create a simple
+program that copies characters from a keyboard to a printer. Initally the
+program is short and works perfectly. However, a few months later, the boss
+requests theat the program also reads from a paper tape reader. The programmer
+modifies the code by adding a global variable and conditional statements.
+Later, the boss requests that the program also write to a paper tape punch,
+requiring even more modifications. As more devices and featues are added, the
+origincal programs becomes more and more complicated. Uncle Bob explains that
+this is how code rot develops as each small change creates new dependencies and
+makes the system harder to maintain. 
