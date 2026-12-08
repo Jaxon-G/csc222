@@ -22,3 +22,12 @@ and building as you go rather than planning everything deatil in advance.
 3.) In the previous episode, we were introduced to the ideas of rigidity,
 fragility and immobility. This is when a system is difficult and expensive to
 change; when changing one part of a system causes unrealted parts to break; whenparts of a system cannot be easily seperated and resued in other projects. The new design smells we should recognize that were presented in this episode were viscosity and needless complexity. When making changes the correct way is more difficult thatn taking shortcuts and when developers add unnecessary features or prepare for possible future requirements that may never happen. 
+
+4.) The acronym YAGNI stands for "you aren't gonna need it." It's a principle
+that encourages developers to avoid adding extra features based on the assumtion
+that they might be need in the furture. This connects to Uncle Bob's arguement
+that adding unnecessary hooks and extension points create unnecessary
+complexity. Each additional feature makes the system more complicated and makes
+it harder to maintian. Uncle Bob emphasizes the importance of having a good set
+of tests so developers can modify their code later without worrying about
+breaking existing features.
