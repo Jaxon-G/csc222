@@ -7,3 +7,14 @@ and running program is the actual product. Other documents that help a
 programmer organize ideas are not the product. This means that software design
 should be understood as something written directly in the source code instead of
 that is completed before the programs starts. 
+
+2.) Uncle Bob aruges against against big design up front in software development
+because in software it is realativley cheap to build and change compared to the cost of designing it. For houses, planning everything before makes sense because
+actually building the house is what is most expensive and correcting mistakes
+after is even more so. Software is different because compiling and testing code
+is relativley inexpensive. To illustrate this, Uncle Bob asks us to imagine a
+world where building a house only costs $100 and it takes one hour and every
+change costs the same amount. Instead of spending a fortune hiring an arhcitect
+to design the entire house, we would build a few rooms and make changes as we
+went. He argues that software development should work similarily by designing
+and building as you go rather than planning everything deatil in advance
