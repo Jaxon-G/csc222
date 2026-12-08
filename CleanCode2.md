@@ -2,7 +2,7 @@
 to build products. Be that archiects who create blueprints to mechanical
 engineers who create technical drawings. In software, the equivelent is the
 source code because it contains all the information needed to create the actual
-program. Uncle Bob says that the source code is the desing, while the compiled
+program. Uncle Bob says that the source code is the design, while the compiled
 and running program is the actual product. Other documents that help a
 programmer organize ideas are not the product. This means that software design
 should be understood as something written directly in the source code instead of
@@ -28,7 +28,7 @@ that encourages developers to avoid adding extra features based on the assumtion
 that they might be need in the furture. This connects to Uncle Bob's arguement
 that adding unnecessary hooks and extension points create unnecessary
 complexity. Each additional feature makes the system more complicated and makes
-it harder to maintian. Uncle Bob emphasizes the importance of having a good set
+it harder to maintain. Uncle Bob emphasizes the importance of having a good set
 of tests so developers can modify their code later without worrying about
 breaking existing features.
 
@@ -39,7 +39,7 @@ requests theat the program also reads from a paper tape reader. The programmer
 modifies the code by adding a global variable and conditional statements.
 Later, the boss requests that the program also write to a paper tape punch,
 requiring even more modifications. As more devices and featues are added, the
-origincal programs becomes more and more complicated. Uncle Bob explains that
+original programs becomes more and more complicated. Uncle Bob explains that
 this is how code rot develops as each small change creates new dependencies and
 makes the system harder to maintain. 
 
@@ -52,3 +52,6 @@ printer. These functions work through file abstraction, allowing different
 devices to be used without chaing the main copy program. This prevents code rot
 because adding new devices no longer requires adding more dependencies or
 ontional statements to the main program.
+
+7.) According to Uncle Bob, object-oriented (OO) design is, at its core, about
+managing dependencies. Although, OO is usually associated with inheritance,     encapsulation, and polymorphism, he says those are only tools used to achieve its more important purpose. The essential characteristic of OO is the ability to invert key dependencies so that high-level things are protected from low-level details. This allpws important parts of a program to remain independent from other parts, making softwarse easier to maintain and modify.
