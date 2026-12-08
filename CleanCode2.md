@@ -17,4 +17,8 @@ world where building a house only costs $100 and it takes one hour and every
 change costs the same amount. Instead of spending a fortune hiring an arhcitect
 to design the entire house, we would build a few rooms and make changes as we
 went. He argues that software development should work similarily by designing
-and building as you go rather than planning everything deatil in advance
+and building as you go rather than planning everything deatil in advance.
+
+3.) In the previous episode, we were introduced to the ideas of rigidity,
+fragility and immobility. This is when a system is difficult and expensive to
+change; when changing one part of a system causes unrealted parts to break; whenparts of a system cannot be easily seperated and resued in other projects. The new design smells we should recognize that were presented in this episode were viscosity and needless complexity. When making changes the correct way is more difficult thatn taking shortcuts and when developers add unnecessary features or prepare for possible future requirements that may never happen. 
