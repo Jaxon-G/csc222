@@ -12,9 +12,13 @@ struct Time {
     
     Time(double secs);
 
-    Time(int h, int m)
+    Time(int h, int m);
 
-    Time(int h, int m, double s)
+    Time(int h, int m, double s);
+
+    double convert_to_seconds() const;
+
+    Time operator+(const Time& other) const;
 
     string to_string() const;
 };
