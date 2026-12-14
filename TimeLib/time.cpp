@@ -26,6 +26,14 @@ Time::Time(int h, int m, double s) {
     second = s;
 }
 
+double Time::convert_to_seconds() const {
+    return 0.0;
+}
+
+Time Time::operator+(const Time& other) const {
+    return time();
+}
+
 string Time::to_string() const {
     string m = std::to_string(minute);
     string s = std::to_string(int(second));
