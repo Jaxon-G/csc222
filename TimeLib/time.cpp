@@ -7,12 +7,11 @@ Time::Time() {
 }
 
 Time::Time(double secs) {
-    Time time;
-    time.hour = int(secs / 3600.0);
-    secs -= time.hour * 3600.0;
-    time.minute = int(secs / 60.0);
-    secs -= time.minute * 60;
-    time.second = secs;
+    hour = int(secs / 3600.0);
+    secs -= hour * 3600.0;
+    minute = int(secs / 60.0);
+    secs -= minute * 60;
+    second = secs;
 }
 
 string Time::to_string() const {
