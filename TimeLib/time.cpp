@@ -14,6 +14,14 @@ Time::Time(double secs) {
     second = secs;
 }
 
+Time::Time(int h, int m) {
+
+}
+
+Time::Time(int h, int m, double s) {
+
+}
+
 string Time::to_string() const {
     string m = std::to_string(minute);
     string s = std::to_string(int(second));
