@@ -27,7 +27,10 @@ Time::Time(int h, int m, double s) {
 }
 
 double Time::convert_to_seconds() const {
-    return 0.0;
+    int minutes = hour * 60 + minute;
+    double seconds = minutes * 60 + second;
+
+    return seconds;
 }
 
 Time Time::operator+(const Time& other) const {
