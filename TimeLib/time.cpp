@@ -16,8 +16,10 @@ Time::Time(double secs) {
 }
 
 string Time::to_string() const {
-    string m = to_
-
-    return "";
+    string m = std::to_string(minute);
+    string s = std::to_string(int(second));
+    if (m.length < 2) m = "0" + m;
+    if (s.length < 2) s = "0" + s;
+    return std::to_string(hour) + ":" + m + ":" + s;
 }
 
