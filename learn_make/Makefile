@@ -1,9 +1,23 @@
-all: f1.o f2.o
-
-f1.o f2.o:
+hey: one two
+	# Outputs "hey", since this is the target name
 	echo $@
-# Equivalent to:
-# f1.o:
-#	 echo f1.o
-# f2.o:
-#	 echo f2.o
+
+	# Outputs all prerequisites newer than the target
+	echo $?
+
+	# Outputs all prerequisites
+	echo $^
+
+	# Outputs the first prerequisite
+	echo $<
+
+	touch hey
+
+one:
+	touch one
+
+two:
+	touch two
+
+clean:
+	rm -f hey one two
